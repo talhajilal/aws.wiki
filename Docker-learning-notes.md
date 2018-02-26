@@ -2,7 +2,8 @@
 Docker Learning Notes
 How to install docker on Centos 6 ( Redhat Linux 6)
 
-
+</pre>
+<pre>
 yum -y install docker-io
 
 start docker service 
