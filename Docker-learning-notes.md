@@ -1,9 +1,9 @@
+
+== Docker ==
 <pre>
 Docker Learning Notes
 How to install docker on Centos 6 ( Redhat Linux 6)
 
-</pre>
-<pre>
 yum -y install docker-io
 
 start docker service 
@@ -12,7 +12,8 @@ service docker start
 
 chkconfig  docker on
 
-
+</pre>
+<pre>
 How to install a test image on docker
 
 1- go to google  , 
