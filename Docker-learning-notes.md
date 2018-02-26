@@ -210,7 +210,7 @@ IMAGE               CREATED             CREATED BY                              
 920777304d1d        14 months ago       /bin/sh -c #(nop) ADD file:47ca6e777c36a4cfff   1.113 MB
 
 
-
+<pre>
  
 
 
@@ -218,6 +218,17 @@ Major difference in a container and an image
 is the top writable layer. 
 
 
+An image is an ordered collection of root filesystem changes and the corresponding execution parameters for use within a container runtime. Images are read-only.
+
+https://docs.docker.com/glossary/?term=image
+A container is an active (or inactive if exited) stateful instantiation of an image.
+
+https://docs.docker.com/glossary/?term=container
+
+
+</pre>
+
+<pre>
 How to create your own docker image
 1- Spin up a container from a base image. 
 2- Install git package in the container
@@ -267,7 +278,7 @@ busybox             1.24                437595becdeb        14 months ago       
 [root@puppet ~]#
 
 
-
+</pre>
  
  
  7-  Now image is ready , lets boat newly created image 
