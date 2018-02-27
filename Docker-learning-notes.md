@@ -284,7 +284,7 @@ busybox             1.24                437595becdeb        14 months ago       
 </pre>
  
  
- 7-  Now image is ready , lets boat newly created image 
+ 7-  Now image is ready , lets boot newly created image 
  
  
 [root@puppet ~]# docker  images
@@ -295,30 +295,3 @@ debian              jessie              b7ccb5a012ed        3 weeks ago         
 busybox             1.24                437595becdeb        14 months ago       1.113 MB
 [root@puppet ~]# docker run -it talha/debian:1.00
 root@db0f19f5f358:/# 
-
-
-Ansible
-Ansible as configuration management , How to use playbook with Ansible,
-
-Install ansible from epel repo on centos
-
-#yum install ansible
-
-
-
-A simple step to verify ansible 
-
-#cp /etc/ansible /etc/ansible-backup 
-#vi /etc/ansible/hosts
-[web]
-192.168.23.29
-:wq
-
-#ansible all -m ping
-tjilal@192.168.2.29 | SUCCESS => {
-    "changed": false,
-    "ping": "pong"
-}
-
-
-</pre>
