@@ -19,7 +19,7 @@ search the storage path location and change it.
 local
 storage_path =
 
-
+</pre>
 <pre>
 
 Once the changes are completed restart docker registry.
@@ -30,8 +30,8 @@ To verify the docker registry, use curl command
 “\”docker-registry server\””
 </pre>
 
+</pre>
 <pre>
-
 
 That’s it!! Your insecure registry is working now.
 
