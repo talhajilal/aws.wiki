@@ -76,7 +76,7 @@ change your docker startup script with insecure registry as per previous step
 
 #docker pull 192.168.1.88:5000/centos
 You are done with insecure registry
-
+</pre>
 Secure Docker Private Registry
 In order to use docker registry with secure URL, try to install apache and configure SSL.
 
