@@ -1,7 +1,7 @@
 https://severalnines.com/blog/installing-kubernetes-cluster-minions-centos7-manage-pods-services
 
 
-
+<pre>
 Running your first containers in Kubernetes
 Ok, you've run one of the getting started guides and you have successfully turned up a Kubernetes cluster. Now what? This guide will help you get oriented to Kubernetes and running your first containers on the cluster.
 
@@ -33,3 +33,4 @@ kubectl delete deployment my-nginx
 Next: Configuration files
 Most people will eventually want to use declarative configuration files for creating/modifying their applications. A simplified introduction is given in a different document.
 
+</pre>
