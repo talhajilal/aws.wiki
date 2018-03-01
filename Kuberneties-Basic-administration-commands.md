@@ -1,4 +1,6 @@
 Kubernetes 
+
+<pre>
 	Deploying first image
 	kubectl run my-nginx --image=nginx --replicas=2 --port=80
 	kubectl get pods
@@ -9,3 +11,6 @@ Access Container from outside the network;
 
 
 	kubectl get services
+
+
+</pre>
