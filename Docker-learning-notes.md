@@ -45,7 +45,10 @@ Docker Ps command
 
 [root@puppet ~]# docker  run -d busybox:1.24  sleep 25
 e36a1334c3cb91baf25abab0a925efd6a6ed3a5988be5df2e12ea6ad3a2b7b10
-<h2>Remove docker images and contaiers\ </h1>
+
+
+== Remove docker images and contaiers
+
 #!/bin/bash
 # Delete all containers
 docker rm $(docker ps -a -q)
