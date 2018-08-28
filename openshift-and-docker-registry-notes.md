@@ -1,3 +1,5 @@
+===
+<p>
 How to push docker images to openshift internal registry and create application from it.
 Chakradhar Rao Jonagam edited this page on Oct 3, 2016 · 3 revisions
 Assuming you have the OCP (openshift container platform) cluster ready and the user has image push permissions on a namespace (ex:- dev)
@@ -20,3 +22,4 @@ Push image to internal registry
 docker push 172.30.43.173:5000/test/localimage
 Create a new app 'myapp' using the pushed image
 oc new-app test/localimage --name=myapp
+</p>
