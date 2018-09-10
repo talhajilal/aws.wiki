@@ -1,6 +1,5 @@
-'''MediaWiki has been successfully installed.'''
+<pre>
 
-Consult the [//meta.wikimedia.org/wiki/Help:Contents User's Guide] for information on using the wiki software.
 ===To Do List===
 <pre>
 1- Clean Wiki and arranged
@@ -2028,4 +2027,5 @@ https://github.com/talhajilal/test-puppet/blob/master/add_new_git_file.sh
 14- change  ( rw init=/bin/bash  ) with  ( graphical utf8  ) 
 15- Reboot 
 
+</pre>
 </pre>
